@@ -41,7 +41,6 @@ st.title("🩺 AI Disease Prediction System")
 a,b,c=st.columns(3)
 a.metric("Models","5")
 b.metric("Status","Online")
-c.metric("Theme","Premium")
 
 def result_box(pred):
     if pred == 1:
